@@ -1,6 +1,6 @@
 {
   "name": "olahome",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OlaHome: public listings of homes in Japan for foreign residents. Read-only: search listings, view one listing, and learn about OlaHome services.",
   "author": {
     "name": "OlaHome",
@@ -15,5 +15,5 @@
     "foreign-residents",
     "mcp"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "privacyPolicyUrl": "https://olahome.jp/en/privacy"
 }
