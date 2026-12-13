@@ -29,6 +29,9 @@ The tools are read-only. They return public listings only and never book or rese
 - "Show me the details of this OlaHome listing."
 - "What does OlaHome do, and can it reserve a room for me?"
 
-## Contact
+## Privacy and contact
+
+Privacy policy: https://olahome.jp/en/privacy
+
 
 booking@olahome.jp · https://olahome.jp · License: MIT.

@@ -18,4 +18,4 @@ Rules:
 - Give the user each listing's url: its page on olahome.jp, where they can ask about the room.
 - Do not state costs, key money or conditions that the results do not contain.
 - OlaHome is not a licensed real-estate broker.
-- Contact: booking@olahome.jp.
+- Privacy policy: https://olahome.jp/en/privacy · Contact: booking@olahome.jp.
